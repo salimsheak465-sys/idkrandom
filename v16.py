@@ -14,7 +14,7 @@ print("\033[96m" + "~" * 52)
 print("         TURBO V16 — YOUR MOM'S FAV SCRIPTER")
 print("~" * 52 + "\033[0m")
 
-_owner_in = input("\033[93m[?] Enter OWNER ID ( PRESS ENTER )): \033[0m").strip()
+_owner_in = "1231812641799012425"
 OWNER_ID = _owner_in if _owner_in.isdigit() else "1231812641799012425"
 
 print("\033[93m[?] ENTER BOT TOKEN ONE PER LINE ")
