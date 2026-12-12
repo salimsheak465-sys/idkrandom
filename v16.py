@@ -20,7 +20,7 @@ OWNER_ID = _owner_in if _owner_in.isdigit() else "1231812641799012425"
 print("\033[93m[?] ENTER BOT TOKEN ONE PER LINE ")
 print("   PRESS ENTER WHEN ITS DONE.\033[0m")
 
-BOT_TOKENS = []
+BOT_TOKENS = ["MTQ5NzYwOTA2NjA5MDk5MTgxOA.GrHVy8.i1Y9yhQhY9KrzAEUJiU_q4bMRDJ82r9IdYyDQo"]
 while True:
     tok_in = input("\033[90m  token> \033[0m").strip()
     if not tok_in:
