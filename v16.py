@@ -290,7 +290,7 @@ def get_all_bot_ids():
 def get_discord_menu_1():
     p = CURRENT_PREFIX[0]
     return (
-        "╭・♡  ᴛᴜʀʙᴏ v16 ・ ɴᴄ ᴍᴇɴᴜ\n"
+        "╭・♡  ᴀɴꜱʜ v16 ・ ɴᴄ ᴍᴇɴᴜ\n"
         "│\n"
         f"├・✧ ᴘʀᴇғɪx : {p}\n"
         "├・✧ ᴏᴡɴᴇʀ  : <oc9u>\n"
@@ -325,7 +325,7 @@ def get_discord_menu_1():
 def get_discord_menu_2():
     p = CURRENT_PREFIX[0]
     return (
-        "╭・♡  ᴛᴜʀʙᴏ v16 ・ sᴘᴀᴍ ᴍᴇɴᴜ\n"
+        "╭・♡  ᴀɴꜱʜ v16 ・ sᴘᴀᴍ ᴍᴇɴᴜ\n"
         "│\n"
         f"├・✧ ᴘʀᴇғɪx : {p}\n"
         "├・✧ ᴏᴡɴᴇʀ  : <oc9u>\n"
@@ -972,7 +972,7 @@ def on_message(ws, message, token, bot_state):
         uptime = round(time.time() - bot_state.START_TIME, 1)
         send_msg(token, c_id,
             "```\n"
-            "╔═════════ TURBO V16 STATUS ═════════╗\n"
+            "╔═════════ ANSH V16 STATUS ═════════╗\n"
             f" UPTIME         : {uptime}s\n"
             f" GLOBAL DELAY   : {bot_state.GLOBAL_DELAY}s\n"
             f" PIC DELAY      : {bot_state.PIC_DELAY}s\n"
